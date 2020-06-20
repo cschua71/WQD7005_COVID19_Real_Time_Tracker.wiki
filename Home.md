@@ -55,7 +55,7 @@ Package for common string operation
 * **json**<br>
 Package used to parse (encode/decode) json string
 
-Data Presentation
+### Data Presentation (Milestone4)
 In this section, we visualize the cleaned data from previous step into the graphs. Also, machine learning algorithm is being used in this stage to predict the COVID-19 trends using the existing data. Moreover, sentiment analysis is being done based on the twitter data where the polarity score is being predicted and the top words related with COVID-19 post is being visualized into word cloud. 
 <pre>
 COVID-19
@@ -80,7 +80,7 @@ Packages used in this milestone
 * **spacy.lang.en.stop_words(STOP_WORDS)**
 * **gensim.parsing.preprocessing(remove_stopwords)**
 
-### Web Deployment
+### Web Deployment (Milestone 5)
 The last steps of this project is to put the insight getting from milestone 4 into a web pages using Flask and Kivy libraries. There will be two files created for Flask application which included the python code and the web page (index.html). This web page will be hosted in localhost with debug mode where we need to run the python code in local when browsing for this web page.
 
 Package used
