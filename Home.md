@@ -1,3 +1,8 @@
+### COVID-19 Tracker
+Presented by: <br>
+Chong Wei Hong WQD180010<br>
+Chua Cheok Shan WQD180096<br>
+
 ## Introduction
 Coronavirus disease 2019, commonly known as COVID-19 is an infectious disease caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2). It was first identified in December 2019 in Wuhan, China. As of 20 June 2020, more than 8.66 million cases have been reported across 188 countries and territories, resulting in more than 460,000 deaths. Among of that, more than 4.24 million people have recovered.
 
@@ -81,12 +86,15 @@ Packages used in this milestone
 * **gensim.parsing.preprocessing(remove_stopwords)**
 
 ### Web Deployment (Milestone 5)
-The last steps of this project is to put the insight getting from milestone 4 into a web pages using Flask and Kivy libraries. There will be two files created for Flask application which included the python code and the web page (index.html). This web page will be hosted in localhost with debug mode where we need to run the python code in local when browsing for this web page.
+The last steps of this project is to deploy the insight getting from milestone 4 in both web and mobile version. For web version, there will be two files created with flask library which included the python code and the web page (index.html). This web page will be hosted in localhost with debug mode where we need to run the python code in local when browsing for this web page. For mobile version, the visualization is presented in a dashboard using streamlit packages and host it a cloud server (Heroku-Paas). Configurations files has been inputted in the git repository.
 
 Package used
 * flask(Flask, render_template,request,jsonify)
-* kivy
+* streamlit 
 
+### Conclusion
+In this submission, we have incorporated a few more enhancement in the project. we have leveraged the time series prediction model (ARIMA) to predict the 10 days rate of change (Case count) of the confirmed covid 19 case. Besides the model has been used for projecting the next 10 days of polarity scores of the tweets. The model was trained using China dataset as it is more initial outbreak country. The parameters of ARIMA model was optimized by minimizing the AIC value. <br>
 
+The project will be further improved in terms of generating a better prediction by accounting more factors in such as split the data into west or east prediction model and taking into account news factors that may/may not affect the progression of the case counts.
 
 
